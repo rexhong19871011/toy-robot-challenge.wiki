@@ -1,0 +1,1 @@
+![TRC Diagram](https://github.com/rexhong19871011/toy-robot-challenge/blob/master/ToyRobotChallenge.Docs/TRC-Diagram.png)
